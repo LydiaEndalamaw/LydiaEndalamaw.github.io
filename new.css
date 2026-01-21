@@ -1,0 +1,387 @@
+/* ================== RESET ================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* ================== HEADER ================== */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.5rem 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ff5e5e;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+nav a {
+    font-size: 1.7rem;
+    margin-left: 3rem;
+    color: #ffffff;
+    text-decoration: none;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    left: 0;
+    bottom: -6px;
+    background: #ff5e5e;
+    transition: 0.3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: #ff5e5e;
+}
+
+/* ================== HOME SECTION ================== */
+section {
+    min-height: 100vh;
+    padding: 10rem 8% 5rem;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6rem;
+    flex-wrap: wrap;
+}
+
+.home-img img {
+    width: 330px;
+    border-radius: 50%;
+    border: 5px solid #ff5e5e;
+    box-shadow: 0 0 40px rgba(255, 94, 94, 0.6);
+    transition: 0.4s;
+}
+
+.home-img img:hover {
+    transform: scale(1.08);
+}
+
+.home-content {
+    max-width: 520px;
+}
+
+.home-content h1 {
+    font-size: 4.2rem;
+    margin-bottom: 1rem;
+}
+
+.home-content h1 span {
+    color: #ff5e5e;
+}
+
+.home-content h3 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: #cccccc;
+}
+
+/* ================== TYPING EFFECT ================== */
+.typing-text span {
+    position: relative;
+    color: #ff5e5e;
+}
+
+.typing-text span::before {
+    content: "Web Developer";
+    animation: words 20s infinite;
+}
+
+.typing-text span::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background: #ff5e5e;
+    right: -6px;
+    animation: cursor 0.7s infinite;
+}
+
+@keyframes words {
+    0%,20% { content: "Web Developer"; }
+    21%,40% { content: "Software Engineer"; }
+    41%,60% { content: "UI/UX Designer"; }
+    61%,80% { content: "Frontend Developer"; }
+    81%,100% { content: "Creative Coder"; }
+}
+
+@keyframes cursor {
+    50% { opacity: 0; }
+}
+
+/* ================== PARAGRAPH ================== */
+.home-content p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    color: #bbbbbb;
+    margin-bottom: 2.5rem;
+}
+
+/* ================== SOCIAL ICONS ================== */
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #ff5e5e;
+    margin-right: 1.2rem;
+    font-size: 1.9rem;
+    color: #ff5e5e;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #ff5e5e;
+    color: #000;
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* ================== BUTTON ================== */
+.btn {
+    display: inline-block;
+    margin-top: 3rem;
+    padding: 1.2rem 3.5rem;
+    font-size: 1.7rem;
+    font-weight: 600;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff5e5e, #ff8a8a);
+    color: #000;
+    text-decoration: none;
+    box-shadow: 0 0 20px rgba(255, 94, 94, 0.6);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(255, 94, 94, 0.9);
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 900px) {
+    .home {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .home-img img {
+        width: 260px;
+    }
+
+    nav a {
+        margin-left: 1.5rem;
+    }
+}
+/* ================= OTHER PAGES ================= */
+
+.page {
+    min-height: 100vh;
+    padding: 12rem 10% 5rem;
+}
+
+.page-title {
+    font-size: 3.8rem;
+    text-align: center;
+    margin-bottom: 4rem;
+    color: #ff5e5e;
+    position: relative;
+}
+
+.page-title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #ff5e5e;
+    display: block;
+    margin: 1.5rem auto 0;
+    border-radius: 5px;
+}
+
+.page-box {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4rem;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+}
+
+/* LIST STYLE */
+.page-list {
+    list-style: none;
+}
+
+.page-list li {
+    font-size: 1.8rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #dddddd;
+    position: relative;
+    padding-left: 3rem;
+}
+
+.page-list li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #ff5e5e;
+    font-weight: bold;
+}
+
+.info-box {
+    flex: 1 1 450px;
+    background: rgba(255, 255, 255, 0.15); /* was 0.05 */
+    padding: 3rem;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+}
+
+.resume-section {
+    text-align: center;
+}
+
+.cv-description {
+    font-size: 1.7rem;
+    color: #cccccc;
+    max-width: 700px;
+    margin: 2rem auto 3rem;
+    line-height: 1.7;
+}
+
+.cv-actions {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+}
+
+.cv-btn i {
+    margin-right: 0.8rem;
+}
+
+.cv-note {
+    margin-top: 3rem;
+    font-size: 1.5rem;
+    color: #bbbbbb;
+}
+
+.cv-note i {
+    color: #ff5e5e;
+    margin-right: 0.6rem;
+}
+
+/* ================= PROJECTS ================= */
+
+.projects-section {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.projects-section h1 {
+    text-align: center;
+    font-size: 3.8rem;
+    color: #ff5e5e;
+    margin-bottom: 5rem;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 3rem;
+}
+
+.project-item {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 3rem;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+    transition: 0.4s;
+}
+
+.project-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 45px rgba(255, 94, 94, 0.5);
+}
+
+.project-item h3 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+}
+
+.project-item h3 i {
+    color: #ff5e5e;
+    margin-right: 0.8rem;
+}
+
+.project-item p {
+    font-size: 1.6rem;
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+/* TECHNOLOGY TAGS */
+.project-tech {
+    margin-top: 2rem;
+}
+
+.tech-tag {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    margin: 0.5rem 0.5rem 0 0;
+    font-size: 1.3rem;
+    border-radius: 20px;
+    background: rgba(255, 94, 94, 0.15);
+    color: #ff5e5e;
+    border: 1px solid #ff5e5e;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+    padding: 3rem;
+    font-size: 1.5rem;
+    color: #aaaaaa;
+    background: rgba(0, 0, 0, 0.6);
+}

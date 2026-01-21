@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background | Lydia Endalamaw</title>
+
+    <link rel="stylesheet" href="new.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* ================== PAGE SPECIFIC STYLES ================== */
+        .background-section {
+            min-height: 100vh;
+            padding: 12rem 10% 5rem;
+        }
+
+        .section-title {
+            font-size: 3.8rem;
+            text-align: center;
+            margin-bottom: 5rem;
+            color: #ff5e5e;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: "";
+            width: 80px;
+            height: 4px;
+            background: #ff5e5e;
+            display: block;
+            margin: 1.5rem auto 0;
+            border-radius: 5px;
+        }
+
+        .info-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            justify-content: center;
+        }
+
+        .info-box {
+            flex: 1 1 450px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .info-box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 50px rgba(255, 94, 94, 0.6);
+        }
+
+        .info-box h3 {
+            font-size: 2.2rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-box span {
+            font-size: 1.4rem;
+            color: #ff5e5e;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .info-box p {
+            font-size: 1.6rem;
+            color: #cccccc;
+            line-height: 1.8;
+        }
+
+        /* ================= PROJECTS ================= */
+        .projects-section {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 8rem 10%;
+        }
+
+        .projects-section h1 {
+            text-align: center;
+            font-size: 3.8rem;
+            color: #ff5e5e;
+            margin-bottom: 5rem;
+        }
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+        }
+
+        .project-item {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+            transition: 0.4s;
+        }
+
+        .project-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 45px rgba(255, 94, 94, 0.5);
+        }
+
+        .project-item h3 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            color: #ffffff;
+        }
+
+        .project-item h3 i {
+            color: #ff5e5e;
+            margin-right: 0.8rem;
+        }
+
+        .project-item p {
+            font-size: 1.6rem;
+            color: #cccccc;
+            line-height: 1.6;
+        }
+
+        .project-tech {
+            margin-top: 2rem;
+        }
+
+        .tech-tag {
+            display: inline-block;
+            padding: 0.6rem 1.5rem;
+            margin: 0.5rem 0.5rem 0 0;
+            font-size: 1.3rem;
+            border-radius: 20px;
+            background: rgba(255, 94, 94, 0.15);
+            color: #ff5e5e;
+            border: 1px solid #ff5e5e;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1rem 2.5rem;
+            font-size: 1.6rem;
+            font-weight: 600;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ff5e5e, #ff8a8a);
+            color: #000;
+            text-decoration: none;
+            box-shadow: 0 0 20px rgba(255, 94, 94, 0.6);
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 35px rgba(255, 94, 94, 0.9);
+        }
+
+        @media (max-width: 900px) {
+            .info-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Lydia</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="background.html" class="active">Background</a>
+        <a href="resume.html">Project & Doc</a>
+         <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- ================= BACKGROUND (Education + Experience) ================= -->
+<section class="background-section">
+    <h1 class="section-title">Background</h1>
+    <div class="info-container">
+        <!-- Education -->
+        <div class="info-box">
+            <h3>BSc in Software Engineering</h3>
+            <span>Bahir Dar University (2021–Present)</span>
+            <p>
+                Currently pursuing a degree in Software Engineering with focus on web development and programming.
+                Completed several academic projects applying real-world skills in frontend design and coding.
+            </p>
+        </div>
+
+        <!-- Experience -->
+        <div class="info-box">
+            <h3>Frontend Developer (Student Projects)</h3>
+            <span>2024 – Present</span>
+            <p>
+                Developed responsive websites and academic projects using HTML, CSS, and JavaScript.
+                Key projects include an online shop, tourism website, hotel booking system, and JavaFX car rental app.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<!--<section class="projects-section">
+    <h1>My Projects</h1>
+    <div class="projects-container">
+        <div class="project-item">
+            <h3><i class="fas fa-laptop-code"></i> Online Shop Project</h3>
+            <p>An e-commerce website built fully by me, focusing on frontend/UI and responsive design.</p>
+            <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+            <a href="https://github.com/LydiaEndalamaw/My_project/tree/main/OnlineShop_Project" class="btn" target="_blank">View Code</a>
+        </div>
+
+        <div class="project-item">
+            <h3><i class="fas fa-car"></i> JavaFX Car Rental System</h3>
+            <p>Group project for Java Programming. I mainly worked on frontend/UI with JavaFX.</p>
+            <div class="project-tech">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">JavaFX</span>
+            </div>
+            <a href="https://github.com/LydiaEndalamaw/My_project/tree/main/JavaFX_CarRentalSystem" class="btn" target="_blank">View Code</a>
+        </div>
+
+        <div class="project-item">
+            <h3><i class="fas fa-map"></i> Lake Tana & Historical Tour Website</h3>
+            <p>A tourism website for Lake Tana and historical sites. Built all frontend/UI pages and connected stylesheets.</p>
+            <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+            <a href="https://github.com/LydiaEndalamaw/My_project/tree/main/TourWebsite_Project" class="btn" target="_blank">View Code</a>
+        </div>
+
+        <div class="project-item">
+            <h3><i class="fas fa-hotel"></i> Hotel Booking System</h3>
+            <p>A responsive hotel booking system with room selection and booking forms, built for practice in frontend and basic backend integration.</p>
+            <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+            <a href="https://github.com/LydiaEndalamaw/My_project/tree/main/HotelBooking_Project" class="btn" target="_blank">View Code</a>
+        </div>
+    </div>
+</section> -->
+
+</body>
+</html>
